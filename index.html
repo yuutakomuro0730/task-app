@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <title>予定管理アプリ</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="app">
+    <h1>今日の予定</h1>
+
+    <div class="add-area">
+      <input id="titleInput" type="text" placeholder="予定名">
+      <input id="dateInput" type="date">
+      <input id="timeInput" type="time">
+      <button id="addBtn">追加</button>
+    </div>
+
+    <div class="rate">
+      達成率：<span id="rateText">0%</span>
+      <div class="bar">
+        <div id="rateBar"></div>
+      </div>
+    </div>
+
+    <div id="list"></div>
+  </div>
+
+  <!-- 編集モーダル -->
+  <div id="editModal" class="modal hidden">
+    <div class="modal-content">
+      <h2>編集</h2>
+      <input id="editTitle" type="text">
+      <input id="editDate" type="date">
+      <input id="editTime" type="time">
+      <button id="saveEdit">保存</button>
+      <button id="cancelEdit">キャンセル</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
